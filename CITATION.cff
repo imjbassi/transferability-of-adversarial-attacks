@@ -5,7 +5,8 @@ type: software
 authors:
   - family-names: Bassi
     given-names: Jaiveer
-    affiliation: Independent Researcher
+    affiliation: "Independent Researcher, USA"
+    orcid: "https://orcid.org/0009-0006-3633-3220"
 version: 1.2.0
 date-released: 2026-09-19
 doi: 10.5281/zenodo.22737839
@@ -20,6 +21,8 @@ preferred-citation:
   authors:
     - family-names: Bassi
       given-names: Jaiveer
+      affiliation: "Independent Researcher, USA"
+      orcid: "https://orcid.org/0009-0006-3633-3220"
   version: 1.2.0
   date-released: 2026-09-19
   doi: 10.5281/zenodo.22737839
