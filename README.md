@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22737839.svg)](https://doi.org/10.5281/zenodo.22737839)
 
+The preprint *Conditioning and Directionality in Adversarial Transfer on CIFAR-10* is on [ResearchGate](https://www.researchgate.net/publication/389746996_Conditioning_and_Directionality_in_Adversarial_Transfer_on_CIFAR-10), with its code and manuscript archived as release [v1.0.3](https://doi.org/10.5281/zenodo.22825172). The manuscript in `paper/` is a later working revision, *What transfer rates do not tell you: conditioning practice in adversarial transfer evaluation*.
+
 **Status: working survey revision. The first-pass evidence audit of all 80 papers is complete and frozen, but it is non-blind; a valid blind reliability assessment is still outstanding. The historical CIFAR-10 records are retained.**
 
 The earlier code evaluated ImageNet classifiers against CIFAR-10 labels and called unconditional target error a transfer success rate. Those results do not establish adversarial transfer. The previous claims of approximately 90% clean accuracy and near-100% transfer are not supported by the released artifacts. See [the audit](docs/AUDIT.md).
