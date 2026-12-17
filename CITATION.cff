@@ -15,14 +15,19 @@ url: "https://doi.org/10.5281/zenodo.22737839"
 abstract: >-
   Reproducible code, experiment records, generated tables, and manuscript for a
   denominator-corrected study of adversarial transfer among CIFAR-10 classifiers.
+# GitHub's "Cite this repository" uses preferred-citation; Zenodo ignores it. It cites
+# v1.0.3, which archives the CIFAR-10 preprint, because the working revision withdraws
+# the v1.1.0/v1.2.0 kappa and keeps the v1.2.0 survey counts only as provisional. Repoint
+# it in the tagged commit of the next release that should be cited (see
+# scripts/build_release_archives.py).
 preferred-citation:
   type: software
-  title: "What transfer rates do not tell you: conditioning practice in adversarial transfer evaluation"
+  title: "Denominator-Complete Adversarial Transfer Study"
   authors:
     - family-names: Bassi
       given-names: Jaiveer
       affiliation: "Independent Researcher, USA"
       orcid: "https://orcid.org/0009-0006-3633-3220"
-  version: 1.2.0
-  date-released: 2026-09-19
-  doi: 10.5281/zenodo.22737839
+  version: 1.0.3
+  date-released: 2026-09-18
+  doi: 10.5281/zenodo.22825172

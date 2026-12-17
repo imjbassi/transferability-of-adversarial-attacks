@@ -6,17 +6,18 @@ aggregate study artifacts have been regenerated.
 
 Release invariant
 -----------------
-The manuscript and README cite Zenodo *concept* DOIs only and name the release
-in prose ("the results reported here correspond to release vX.Y.Z"). Never cite
-a version DOI: Zenodo mints it when the tag is archived, so no snapshot can
-contain its own version DOI, and any that cites one permanently points at a
-different snapshot than the one the reader is holding.
+The manuscript and README name the release being built in prose ("the results
+reported here correspond to release vX.Y.Z") and cite the Zenodo *concept* DOI.
+Never cite the version DOI of the release being built: Zenodo mints it only when
+the GitHub release is archived, so no snapshot can contain its own version DOI.
+An earlier release cited on purpose is cited by its own version DOI.
 
 The prose version string is therefore a pointer that must be accurate at the
 tagged commit. Any release that changes the paper must bump it in the *same*
-commit that gets tagged -- ``paper/main.tex`` (Section "Evidence status and
-limitations"), ``README.md`` (Citation), and ``version``/``date-released`` in
-``CITATION.cff`` -- then tag that commit. Bumping after tagging reintroduces
+commit that gets tagged -- ``paper/main.tex`` (Section "Limitations"),
+``README.md`` (Citation), and ``version``/``date-released`` in
+``CITATION.cff``, plus its ``preferred-citation`` if the new release is the one
+to cite -- then tag that commit. Bumping after tagging reintroduces
 exactly the mismatch this rule exists to prevent.
 """
 
