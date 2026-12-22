@@ -96,7 +96,7 @@ def run_attack(args):
         subprocess.run([sys.executable, str(HERE / "shimmed_attack.py"), *argv], cwd=args.sgm_root, check=True)
         count, digest = folder_digest(out)
         update_manifest(args.work_dir, f"attack_{name}", dict(
-            release_argv=argv[:3] + ["<work-dir>/adv_" + name] + argv[4:7] + ["<data>"], started_utc=started,
+            release_argv=argv[:3] + ["<work-dir>/adv_" + name] + argv[4:9] + ["<data>"], started_utc=started,
             finished_utc=dt.datetime.now(dt.timezone.utc).isoformat(), images=count, adversarial_digest=digest,
             defaults_used="epsilon 16, num-steps 10, step-size 2 (/255), momentum 0, rand_init False (deterministic)"))
 

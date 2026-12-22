@@ -147,6 +147,8 @@ def _write_tree(
     anonymize_json: bool,
     exclude_suffixes: set[str] | None = None,
 ) -> None:
+    if not source.is_dir():
+        raise FileNotFoundError(f"Release source directory is missing: {source}")
     excluded = exclude_suffixes or set()
     for path in sorted(source.rglob("*")):
         if not path.is_file() or path.suffix in excluded or "__pycache__" in path.parts:
@@ -165,7 +167,7 @@ def build_anonymous_supplement(path: Path) -> None:
             archive.write(ROOT / relative, f"source/{relative}")
         _write_tree(
             archive,
-            ROOT / "artifacts" / "study",
+            ROOT / "results" / "study",
             "results/study",
             anonymize_json=True,
         )
@@ -195,7 +197,7 @@ def build_public_record(path: Path) -> None:
         archive.write(ROOT / "LICENSE", "LICENSE")
         _write_tree(
             archive,
-            ROOT / "artifacts" / "study",
+            ROOT / "results" / "study",
             "results/study",
             anonymize_json=False,
         )

@@ -11,6 +11,7 @@ dependencies = ["torch==2.6.0", "torchvision==0.21.0", "numpy==1.26.4", "foolbox
 
 [project.optional-dependencies]
 test = ["pytest==8.3.5"]
+survey = ["pymupdf", "requests"]
 
 [tool.setuptools.packages.find]
 include = ["transferlab*"]

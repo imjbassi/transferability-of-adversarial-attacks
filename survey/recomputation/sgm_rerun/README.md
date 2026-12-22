@@ -53,6 +53,8 @@ python -m pytest -q survey/test_audit_tools.py -k Sgm
 
 The test recomputes `run1/summary.json` from the per-example CSV. Adversarial PNGs are not committed; their digests are in the manifest.
 
+The `release_argv` entries in `run1/manifest.json` were written by an earlier version of `run.py` that dropped two items when redacting paths: each list ends `"--batch-size", "<data>"` where the command actually run ended `"--batch-size", "40", "--input_dir", "<data>"`. Only the record is affected, not the run.
+
 Not run:
 - the one-step FGSM results (Table 2), MI/DI/TI and their combinations, and the γ sweeps;
 - the other six source models (Table 1, Figure 2);

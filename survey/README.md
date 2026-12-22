@@ -21,7 +21,7 @@ Machine-readable record for the 80-paper survey in the manuscript.
 | `semantic_scholar_raw.json` | Complete paginated Semantic Scholar response |
 | `corpus.csv` | Citation-sorted, text-filtered top-80 list (frozen) |
 | `query_semantic_scholar.py` | Reruns the query; this creates a new time-indexed corpus and does not reproduce the frozen one |
-| `download_papers.py` | Downloads openly accessible corpus PDFs and extracts text; the cache stays outside the repository |
+| `download_papers.py` | Downloads openly accessible corpus PDFs and extracts text; the cache stays outside the repository. Needs PyMuPDF and requests: `pip install -e '.[survey]'` |
 
 ### Coding scheme and codes
 
